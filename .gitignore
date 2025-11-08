@@ -1,0 +1,103 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+!/tools/*.jar
+
+# Frida
+frida-server*
+*.pyc
+__pycache__/
+
+# Analysis outputs
+android-security-audit/
+analysis/
+reports/
+logs/
+*.log
+*.pcap
+*.dump
+
+# Certificates and keys
+*.pem
+*.crt
+*.key
+*.p12
+*.jks
+*.keystore
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# Build files
+build/
+dist/
+out/
+
+# Node modules (if using any JS tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python
+venv/
+env/
+*.egg-info/
+pip-log.txt
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Sensitive data
+credentials.txt
+passwords.txt
+api_keys.txt
+secrets.*
+config.json
+!config.example.json
+
+# MongoDB exports
+*.json
+!package.json
+!*.example.json
+
+# Screenshots and media
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.avi
+!docs/images/*
+
+# Custom ignore
+TODO.md
+NOTES.md
+private/
